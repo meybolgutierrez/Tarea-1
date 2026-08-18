@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(240, 191, 227);
+}
+h1{
+    background-color: rgb(239, 239, 240);
+    color:  rgb(240, 191, 227);
+}
+p{
+    background-color: rgb(239, 239, 240);;
+    color:  rgb(240, 191, 227);
+}
+img{
+    width:200px;
+    height:100px;
+}
+.medio{
+    background-color: yellow;
+    font-family: fantasy;
+    color: black;
+}
+.prime{
+    background-color: red;
+}
+.ult{
+    background-color: green;
+}
+.bandera{
+    background-color: white;
+}
+#primera{
+    background-color: rgb(172, 100, 180);
+}
